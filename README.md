@@ -28,7 +28,7 @@ Make sure you have the following installed on your system:
 
 1. Clone the repository:
 ```
-git clone https://github.com/akhilathuluri/Next-Word-Prediction.git
+git clone https://github.com/HarivaramPoojaRai/Next-Word-Prediction.git
 ```
 2. Navigate to the project directory:
 ```
@@ -92,13 +92,6 @@ If you would like to contribute to the project, please follow these steps:
 3. Click the "Generate" button.
 4. The generated text will be displayed below the input form.
 
-
-### Acknowledgments
-1. This project was developed as part of MRU CSE App Development Project.
-
-### Outputs
-1. ![image](https://github.com/akhilathuluri/Next-Word-Prediction/assets/89147384/8ab3167d-b1ec-41f2-9a28-8bcfff27f5e7)
-2. ![image](https://github.com/akhilathuluri/Next-Word-Prediction/assets/89147384/f3c555bc-0bf6-4bed-b638-418f33b927b2)
 
 ### License
 This project is licensed under the MIT License - see the LICENSE file for details.
